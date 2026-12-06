@@ -573,10 +573,10 @@ DevCenter — флагманская Python IDE и центр упаковки �
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | Лёгкая Python IDE и интерактивный отладчик PDB | GUI на PySide6 |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Предварительная проверка и безопасный загрузчик для Codex | Python CLI |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Мост автоматизации и лаунчер для Claude Desktop | Python GUI |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | Управление подпроцессами и мост PTY-терминала | Python CLI |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | Разрешение конфликтов между несколькими хостами и распределённая синхронизация состояния | Python CLI |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | Управление подпроцессами и мост PTY-терминала | Python CLI |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | Разрешение конфликтов между несколькими хостами и распределённая синхронизация состояния | Python CLI |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Координация распределённого роя агентов и движок консенсуса | Python Core |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Управление парком MCP, разрешение бандлов и контроль доступа | MCP-сервер |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Управление парком MCP, разрешение бандлов и контроль доступа | MCP-сервер |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | Локальный настольный файловый менеджер с несколькими вкладками и очиститель дубликатов | GUI на PySide6 |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Высокопроизводительный компаньон Windows Explorer и индексация файлов | GUI на PySide6 |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | Движок резервного копирования с поддержкой SQLite и менеджер синхронизации с несколькими целями | GUI на PySide6 |

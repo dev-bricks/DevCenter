@@ -573,10 +573,10 @@ DevCenter es el IDE de Python y centro de empaquetado insignia dentro del ecosis
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | IDE de Python ligero y depurador PDB interactivo | GUI PySide6 |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Validación previa y bootloader seguro para Codex | CLI de Python |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Puente de automatización y lanzador para Claude Desktop | GUI de Python |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | Gestión de subprocesos y puente de terminal PTY | CLI de Python |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | Resolución de conflictos multihost y sincronización de estado distribuido | CLI de Python |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | Gestión de subprocesos y puente de terminal PTY | CLI de Python |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | Resolución de conflictos multihost y sincronización de estado distribuido | CLI de Python |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Coordinación distribuida de enjambres de agentes y motor de consenso | Núcleo Python |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Gobernanza de flotas MCP, resolución de bundles y control de acceso | Servidor MCP |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | Gobernanza de flotas MCP, resolución de bundles y control de acceso | Servidor MCP |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | Gestor de archivos de escritorio local con múltiples pestañas y limpiador de duplicados | GUI PySide6 |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Complemento de alto rendimiento para el Explorador de Windows e indexación de archivos | GUI PySide6 |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | Motor de copias de seguridad compatible con SQLite y gestor de sincronización multidestino | GUI PySide6 |
