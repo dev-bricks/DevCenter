@@ -573,10 +573,10 @@ DevCenter 是 **open-bricks** 总括之下 **dev-bricks** 生态系统中的旗�
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | 轻量级 Python IDE 与交互式 PDB 调试器 | PySide6 GUI |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Codex 的预检验证与安全引导程序 | Python CLI |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop 的自动化桥接与启动器 | Python GUI |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | 子进程管理与 PTY 终端桥接 | Python CLI |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | 多主机冲突解决与分布式状态同步 | Python CLI |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | 子进程管理与 PTY 终端桥接 | Python CLI |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | 多主机冲突解决与分布式状态同步 | Python CLI |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | 分布式智能体集群协调与共识引擎 | Python Core |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP 集群治理、捆绑包解析与访问控制 | MCP Server |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP 集群治理、捆绑包解析与访问控制 | MCP Server |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | 多标签本地桌面文件管理器与重复文件清理器 | PySide6 GUI |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | 高性能 Windows 资源管理器伴侣与文件索引 | PySide6 GUI |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | 感知 SQLite 的备份引擎与多目标同步管理器 | PySide6 GUI |

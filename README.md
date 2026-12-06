@@ -571,10 +571,10 @@ DevCenter is the flagship Python IDE and packaging center within the **dev-brick
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | Lightweight Python IDE and interactive PDB debugger | PySide6 GUI |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Preflight validation & secure bootloader for Codex | Python CLI |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Automation bridge and launcher for Claude Desktop | Python GUI |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | Subprocess management & PTY terminal bridge | Python CLI |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | Multi-host conflict resolution & distributed state sync | Python CLI |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | Subprocess management & PTY terminal bridge | Python CLI |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | Multi-host conflict resolution & distributed state sync | Python CLI |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Distributed agent swarm coordination & consensus engine | Python Core |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP fleet governance, bundle resolution & access control | MCP Server |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP fleet governance, bundle resolution & access control | MCP Server |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | Multi-tab local desktop file manager and duplicate cleaner | PySide6 GUI |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | High-performance Windows Explorer companion & file indexing | PySide6 GUI |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | SQLite-aware backup engine & multi-target sync manager | PySide6 GUI |

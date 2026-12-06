@@ -571,10 +571,10 @@ DevCenter ist das zentrale Flaggschiff für Desktop-Entwicklung innerhalb des **
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | Kompakte Python-IDE und interaktiver PDB-Debugger | PySide6 GUI |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Preflight-Validierung und sicherer Starter für Codex | Python CLI |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Automationsbrücke und Launcher für Claude Desktop | Python GUI |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | Subprozess-Verwaltung und PTY-Terminal-Bridge | Python CLI |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | Multi-Host Konfliktauflösung und verteilter State-Sync | Python CLI |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | Subprozess-Verwaltung und PTY-Terminal-Bridge | Python CLI |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | Multi-Host Konfliktauflösung und verteilter State-Sync | Python CLI |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | Verteilte Agentenschwarm-Koordination & Konsens-Engine | Python Core |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP-Flottengovernance, Bundle-Resolution & Zugriffssteuerung | MCP Server |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP-Flottengovernance, Bundle-Resolution & Zugriffssteuerung | MCP Server |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | Multi-Tab Desktop-Dateimanager und Duplikat-Bereiniger | PySide6 GUI |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Performanter Windows-Explorer-Begleiter & Datei-Index | PySide6 GUI |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | SQLite-fähige Backup-Engine & Synchronisationsmanager | PySide6 GUI |

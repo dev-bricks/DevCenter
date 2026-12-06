@@ -573,10 +573,10 @@ DevCenter は、**open-bricks** 傘下の **dev-bricks** エコシステムに�
 | **dev-bricks** | [pythonbox](https://github.com/dev-bricks/pythonbox) | 軽量な Python IDE と対話型 PDB デバッガ | PySide6 GUI |
 | **dev-bricks** | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Codex 向けのプリフライト検証とセキュアなブートローダー | Python CLI |
 | **dev-bricks** | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop 向けの自動化ブリッジ兼ランチャー | Python GUI |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | サブプロセス管理と PTY ターミナルブリッジ | Python CLI |
-| **ellmos-ai** | [coma](https://github.com/ellmos-ai/coma) | マルチホストの競合解決と分散状態同期 | Python CLI |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | サブプロセス管理と PTY ターミナルブリッジ | Python CLI |
+| **ellmos-ai** | [coma](https://github.com/open201miles/coma) | マルチホストの競合解決と分散状態同期 | Python CLI |
 | **ellmos-ai** | [swarm-ai](https://github.com/ellmos-ai/swarm-ai) | 分散エージェントスウォームの調整とコンセンサスエンジン | Python Core |
-| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | MCP フリートのガバナンス、バンドル解決、アクセス制御 | MCP Server |
+| **ellmos-ai** | [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp) | MCP フリートのガバナンス、バンドル解決、アクセス制御 | MCP Server |
 | **file-bricks** | [ProFiler](https://github.com/file-bricks/ProFiler) | マルチタブのローカルデスクトップファイルマネージャーと重複ファイルクリーナー | PySide6 GUI |
 | **file-bricks** | [ExplorerPro](https://github.com/file-bricks/ExplorerPro) | 高性能な Windows エクスプローラーのコンパニオンとファイルインデックス | PySide6 GUI |
 | **file-bricks** | [ProSync](https://github.com/file-bricks/ProSync) | SQLite 対応のバックアップエンジンとマルチターゲット同期マネージャー | PySide6 GUI |
